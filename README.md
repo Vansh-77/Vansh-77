@@ -35,18 +35,6 @@ Building autonomous systems using AI, robotics, and embedded hardware.
 
 ---
 
-# Featured Projects
-
-| Project | Description |
-|----------|-------------|
-| 🤖 Object Follower | Raspberry Pi + ESP32 + Computer Vision robot |
-| 🧠 CNN Double DQN Navigation | Reinforcement Learning agent for GridWorld navigation |
-| 🚗 Driving Simulator | AI-ready vehicle simulator for robotics research |
-| 🦾 Robotic Arm Simulator | Inverse Kinematics & Path Planning |
-| 🛰 ROS2 Nav2 Manual Implementation | Navigation Stack built from scratch |
-
----
-
 # Tech Stack
 
 ### Languages
