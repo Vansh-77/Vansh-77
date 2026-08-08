@@ -60,6 +60,7 @@ Building autonomous systems using AI, robotics, and embedded hardware.
 ![Raspberry Pi](https://img.shields.io/badge/RaspberryPi-C51A4A?style=for-the-badge&logo=raspberrypi)
 ![ESP32](https://img.shields.io/badge/ESP32-black?style=for-the-badge)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![STM32](https://img.shields.io/badge/STM32-black?style=for-the-badge&logo=stm32&logoColor=black)
 
 ### Tools
 
